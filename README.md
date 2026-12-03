@@ -9,11 +9,12 @@ An analytic essay examining how sovereign bond yields act as a rapid check on fi
 ## Themes and Topics:
 
 
-- **Fiscal Dominance (Sargent & Wallace)** 
-- **Yield Curves & Term Premia**
-- **Market Microstructure & Forced Deleveraging** 
-- **Exorbitant Privilege & Safe-Haven Erosion**
-- **Political Economy**
-
+- **Fiscal Dominance (Sargent & Wallace, 1981)** 
+- **Yield Curves & Term Premia (Acharya & Laarits, 2026)**
+- **Market Microstructure & Forced Deleveraging (Pinter, 2023)** 
+- **Exorbitant Privilege & Safe-Haven Erosion (Tran, 2025; Sløk, 2025)**
+- **Political Economy (Yardeni, 1983)**
+- **Worlds-systems Theory (Wallerstein, 1974)**
+- **The Changing World Order (Dalio, 2020)**
 
 *Note: Market data and case studies reflect conditions through May 2026*
